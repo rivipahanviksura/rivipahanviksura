@@ -71,6 +71,10 @@
             "label": "Python"
           },
           {
+            "icon": "brand:openjdk",
+            "label": "Java"
+          },
+          {
             "icon": "code",
             "label": "FastAPI"
           },
@@ -85,15 +89,11 @@
           {
             "icon": "terminal",
             "label": "SQL"
-          },
-          {
-            "icon": "brand:openjdk",
-            "label": "Java"
           }
         ]
       },
       {
-        "title": "Testing & tools",
+        "title": "Quality assurance",
         "items": [
           {
             "icon": "monitoring",
@@ -104,6 +104,10 @@
             "label": "Postman"
           },
           {
+            "icon": "code",
+            "label": "Swagger UI"
+          },
+          {
             "icon": "monitoring",
             "label": "JMeter"
           },
@@ -112,12 +116,58 @@
             "label": "Cucumber"
           },
           {
+            "icon": "code_xml",
+            "label": "TestNG"
+          },
+          {
+            "icon": "terminal",
+            "label": "Apache POI"
+          }
+        ]
+      },
+      {
+        "title": "AI & LLM",
+        "items": [
+          {
+            "icon": "code",
+            "label": "LangChain"
+          },
+          {
+            "icon": "code_xml",
+            "label": "RAG"
+          },
+          {
+            "icon": "deployed_code",
+            "label": "Pinecone"
+          },
+          {
+            "icon": "terminal",
+            "label": "Embeddings"
+          }
+        ]
+      },
+      {
+        "title": "Tools & design",
+        "items": [
+          {
             "icon": "brand:githubactions",
             "label": "Git & GitHub"
           },
           {
+            "icon": "monitoring",
+            "label": "Jira"
+          },
+          {
             "icon": "palette",
             "label": "Figma"
+          },
+          {
+            "icon": "palette",
+            "label": "Photoshop"
+          },
+          {
+            "icon": "palette",
+            "label": "Illustrator"
           }
         ]
       }
