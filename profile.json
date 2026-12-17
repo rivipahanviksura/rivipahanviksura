@@ -18,7 +18,9 @@
     "buttons"
   ],
   "hidden": [
-    "wave"
+    "wave",
+    "stats",
+    "streak"
   ],
   "hero": {
     "greeting": "Hi, I'm",
