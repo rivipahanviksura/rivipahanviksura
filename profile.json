@@ -196,6 +196,12 @@
         "label": "LinkedIn",
         "url": "https://www.linkedin.com/in/rivi-pahan-viksura-hewapawulage-b941bb408/",
         "style": "tonal"
+      },
+      {
+        "icon": "brand:x",
+        "label": "X",
+        "url": "https://x.com/rivipahan",
+        "style": "tonal"
       }
     ],
     "card": false
