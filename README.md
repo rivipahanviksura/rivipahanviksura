@@ -12,7 +12,7 @@
 
 <a href="https://github.com/rivipahanviksura/foodie-go"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-foodie-go-dark.svg"><img src="assets/project-foodie-go-light.svg" width="49%" alt="foodie-go"></picture></a>
 
-<a href="https://github.com/rivipahanviksura?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-1-dark.svg"><img src="assets/button-1-light.svg" width="auto" alt="All repositories"></picture></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/rivi-pahan-viksura-hewapawulage-b941bb408/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-2-dark.svg"><img src="assets/button-2-light.svg" width="auto" alt="LinkedIn"></picture></a>
+<a href="https://github.com/rivipahanviksura?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-1-dark.svg"><img src="assets/button-1-light.svg" width="auto" alt="All repositories"></picture></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/rivi-pahan-viksura-hewapawulage-b941bb408/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-2-dark.svg"><img src="assets/button-2-light.svg" width="auto" alt="LinkedIn"></picture></a>&nbsp;&nbsp;<a href="https://x.com/rivipahan"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-3-dark.svg"><img src="assets/button-3-light.svg" width="auto" alt="X"></picture></a>
 
 <a href="https://metawka.github.io/expressive-profile/?from=rivipahanviksura"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/credit-dark.svg"><img src="assets/credit-light.svg" width="auto" alt="Made with Expressive Profile"></picture></a>
 
