@@ -175,8 +175,12 @@
         "url": "https://www.linkedin.com/in/rivi-pahan-viksura-hewapawulage-b941bb408/"
       },
       {
-        "icon": "language",
+        "icon": "brand:microsoftoutlook",
         "url": "mailto:rivipahanviksura@gmail.com"
+      },
+      {
+        "icon": "brand:x",
+        "url": "https://x.com/rivipahan"
       }
     ],
     "variant": "chip",
