@@ -1,19 +1,19 @@
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile-v2/hero-dark.svg"><img src="assets/profile-v2/hero-light.svg" width="100%" alt="Hello, I am Rivi Pahan, a developer and QA enthusiast"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Hi, I&#x27;m Rivi Pahan"></picture>
 
-[![GitHub](https://img.shields.io/badge/GitHub-24292f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rivipahanviksura) [![LinkedIn](https://img.shields.io/badge/LinkedIn-4169B4?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rivi-pahan-viksura-hewapawulage-b941bb408/) [![Email](https://img.shields.io/badge/Email-666b7b?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rivipahanviksura@gmail.com)
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-l-dark.svg"><img src="assets/social-l-light.svg" width="22.994%" alt=""></picture><a href="https://github.com/rivipahanviksura"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-1-dark.svg"><img src="assets/social-1-light.svg" width="23.327%" alt="githubactions"></picture></a><a href="https://www.linkedin.com/in/rivi-pahan-viksura-hewapawulage-b941bb408/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-2-dark.svg"><img src="assets/social-2-light.svg" width="21.159%" alt="group"></picture></a><a href="mailto:rivipahanviksura@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-3-dark.svg"><img src="assets/social-3-light.svg" width="9.523%" alt="language"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-r-dark.svg"><img src="assets/social-r-light.svg" width="22.994%" alt=""></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile-v2/about-dark.svg"><img src="assets/profile-v2/about-light.svg" width="100%" alt="About me: Building useful software and creating clear experiences"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about-light.svg" width="100%" alt="About me"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile-v2/stack-dark.svg"><img src="assets/profile-v2/stack-light.svg" width="100%" alt="Tech stack: Python, FastAPI, Angular, React, SQL, Git, Selenium, Postman, JMeter, Cucumber and Figma"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
 
-### Featured projects
+<a href="https://github.com/rivipahanviksura/meal-connect"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-meal-connect-dark.svg"><img src="assets/project-meal-connect-light.svg" width="49%" alt="meal-connect"></picture></a>&nbsp;<a href="https://github.com/rivipahanviksura/globemed"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-globemed-dark.svg"><img src="assets/project-globemed-light.svg" width="49%" alt="globemed"></picture></a>
 
-<a href="https://github.com/rivipahanviksura/meal-connect"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile-v2/meal-connect-dark.svg"><img src="assets/profile-v2/meal-connect-light.svg" width="49%" alt="Meal Connect"></picture></a>&nbsp;<a href="https://github.com/rivipahanviksura/globemed"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile-v2/globemed-dark.svg"><img src="assets/profile-v2/globemed-light.svg" width="49%" alt="GlobeMed"></picture></a>
+<a href="https://github.com/rivipahanviksura/foodie-go"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-foodie-go-dark.svg"><img src="assets/project-foodie-go-light.svg" width="49%" alt="foodie-go"></picture></a>
 
-<a href="https://github.com/rivipahanviksura/foodie-go"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile-v2/foodie-go-dark.svg"><img src="assets/profile-v2/foodie-go-light.svg" width="49%" alt="FoodieGo"></picture></a>
+<a href="https://github.com/rivipahanviksura?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-1-dark.svg"><img src="assets/button-1-light.svg" width="auto" alt="All repositories"></picture></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/rivi-pahan-viksura-hewapawulage-b941bb408/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-2-dark.svg"><img src="assets/button-2-light.svg" width="auto" alt="LinkedIn"></picture></a>
 
-[Explore all repositories →](https://github.com/rivipahanviksura?tab=repositories)
+<a href="https://metawka.github.io/expressive-profile/?from=rivipahanviksura"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/credit-dark.svg"><img src="assets/credit-light.svg" width="auto" alt="Made with Expressive Profile"></picture></a>
 
 </div>

@@ -1,0 +1,203 @@
+{
+  "version": 1,
+  "login": "rivipahanviksura",
+  "seed": "#6382d1",
+  "seedFromAvatar": false,
+  "scheme": "tonalSpot",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "socials",
+    "about",
+    "stack",
+    "projects",
+    "stats",
+    "streak",
+    "wave",
+    "buttons"
+  ],
+  "hidden": [
+    "wave",
+    "stats",
+    "streak"
+  ],
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "Rivi Pahan",
+    "subtitle": "Building software, testing ideas, creating experiences",
+    "typing": true,
+    "avatarShape": "cookie12",
+    "chips": [
+      {
+        "icon": "location_on",
+        "label": "Sri Lanka"
+      },
+      {
+        "icon": "code",
+        "label": "Developer"
+      },
+      {
+        "icon": "palette",
+        "label": "Designer"
+      }
+    ]
+  },
+  "about": {
+    "title": "About me",
+    "items": [
+      {
+        "icon": "code_xml",
+        "label": "Software developer"
+      },
+      {
+        "icon": "monitoring",
+        "label": "Quality assurance"
+      },
+      {
+        "icon": "palette",
+        "label": "Creative designer"
+      }
+    ]
+  },
+  "stack": {
+    "title": "Tech stack",
+    "groups": [
+      {
+        "title": "Development",
+        "items": [
+          {
+            "icon": "brand:python",
+            "label": "Python"
+          },
+          {
+            "icon": "code",
+            "label": "FastAPI"
+          },
+          {
+            "icon": "code_xml",
+            "label": "Angular"
+          },
+          {
+            "icon": "code",
+            "label": "React"
+          },
+          {
+            "icon": "terminal",
+            "label": "SQL"
+          },
+          {
+            "icon": "brand:openjdk",
+            "label": "Java"
+          }
+        ]
+      },
+      {
+        "title": "Testing & tools",
+        "items": [
+          {
+            "icon": "monitoring",
+            "label": "Selenium"
+          },
+          {
+            "icon": "terminal",
+            "label": "Postman"
+          },
+          {
+            "icon": "monitoring",
+            "label": "JMeter"
+          },
+          {
+            "icon": "code",
+            "label": "Cucumber"
+          },
+          {
+            "icon": "brand:githubactions",
+            "label": "Git & GitHub"
+          },
+          {
+            "icon": "palette",
+            "label": "Figma"
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "manual",
+    "repos": [
+      "meal-connect",
+      "globemed",
+      "foodie-go"
+    ],
+    "overrides": {
+      "meal-connect": {
+        "text": "A surplus-food sharing platform",
+        "icon": "favorite"
+      },
+      "globemed": {
+        "text": "Medical centre management system",
+        "icon": "deployed_code"
+      },
+      "foodie-go": {
+        "text": "Android food ordering application",
+        "icon": "android"
+      }
+    },
+    "empty": "No description yet.",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "GitHub activity",
+    "stars": "Stars earned",
+    "contributions": "Contributions this year",
+    "repos": "Public repos",
+    "followers": "Followers",
+    "calendar": "Last 21 days",
+    "weekdays": "SMTWTFS",
+    "languages": "Languages across my repositories",
+    "showLanguages": true
+  },
+  "streak": {
+    "title": "Streak",
+    "current": "Current streak",
+    "longest": "Longest this year",
+    "days": "days"
+  },
+  "socials": {
+    "items": [
+      {
+        "icon": "brand:githubactions",
+        "url": "https://github.com/rivipahanviksura"
+      },
+      {
+        "icon": "group",
+        "url": "https://www.linkedin.com/in/rivi-pahan-viksura-hewapawulage-b941bb408/"
+      },
+      {
+        "icon": "language",
+        "url": "mailto:rivipahanviksura@gmail.com"
+      }
+    ],
+    "variant": "chip",
+    "fill": "tonal",
+    "card": true
+  },
+  "buttons": {
+    "items": [
+      {
+        "icon": "book_2",
+        "label": "All repositories",
+        "url": "https://github.com/rivipahanviksura?tab=repositories",
+        "style": "filled"
+      },
+      {
+        "icon": "group",
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/rivi-pahan-viksura-hewapawulage-b941bb408/",
+        "style": "tonal"
+      }
+    ],
+    "card": false
+  }
+}
