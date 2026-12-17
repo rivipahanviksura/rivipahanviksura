@@ -75,20 +75,33 @@
             "label": "Java"
           },
           {
-            "icon": "code",
-            "label": "FastAPI"
-          },
-          {
             "icon": "code_xml",
             "label": "Angular"
           },
           {
             "icon": "code",
-            "label": "React"
+            "label": "Flutter"
           },
           {
-            "icon": "terminal",
-            "label": "SQL"
+            "icon": "code",
+            "label": "React"
+          }
+        ]
+      },
+      {
+        "title": "Database",
+        "items": [
+          {
+            "icon": "deployed_code",
+            "label": "PostgreSQL"
+          },
+          {
+            "icon": "deployed_code",
+            "label": "MySQL"
+          },
+          {
+            "icon": "deployed_code",
+            "label": "Firebase"
           }
         ]
       },
@@ -102,14 +115,6 @@
           {
             "icon": "terminal",
             "label": "Postman"
-          },
-          {
-            "icon": "code",
-            "label": "Swagger UI"
-          },
-          {
-            "icon": "monitoring",
-            "label": "JMeter"
           },
           {
             "icon": "code",
@@ -134,6 +139,10 @@
           },
           {
             "icon": "code_xml",
+            "label": "LangGraph"
+          },
+          {
+            "icon": "code_xml",
             "label": "RAG"
           },
           {
@@ -141,8 +150,12 @@
             "label": "Pinecone"
           },
           {
+            "icon": "code",
+            "label": "OpenAI API"
+          },
+          {
             "icon": "terminal",
-            "label": "Embeddings"
+            "label": "Ollama"
           }
         ]
       },
@@ -167,7 +180,7 @@
           },
           {
             "icon": "palette",
-            "label": "Illustrator"
+            "label": "Premiere Pro"
           }
         ]
       }
